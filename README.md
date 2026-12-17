@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://abdelouahed.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6D38B5?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/abdelouahed-id-boubrik"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1859A7?style=for-the-badge" /></a>
+  <a href="https://linkedin.com/in/abdelouahed-id"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1859A7?style=for-the-badge" /></a>
   <a href="https://twitter.com/evl_44"><img alt="X" src="https://img.shields.io/badge/evl__44-14122E?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://instagram.com/abdoidboubrik"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-B42979?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:abdelouahedidboubrik@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-A33650?style=for-the-badge&logo=gmail&logoColor=white" /></a>
