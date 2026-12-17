@@ -1,51 +1,38 @@
+<img src="./banner.png" width="100%" alt="Salam, I'm Abdelouahed Id-Boubrik (EVL44) — Computer Engineering and Embedded Systems" />
+
 <p align="center">
+  <strong><a href="https://abdelouahed.vercel.app/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/abdelouahed-id-boubrik">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:abdelouahedidboubrik@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://twitter.com/evl_44">X</a> &nbsp; · &nbsp;
+  <a href="https://instagram.com/abdoidboubrik">Instagram</a>
+</p>
 
-<h2 align="center" style="display: flex; justify-content: center; gap: 10px;">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=b40e9e&center=true&vCenter=true&width=700&lines=Salam%2C+I+am+Abdelouahed;aka+EVL44;Computer+Engineer;Embedded+Systems;Python%2C+ML%2C+Cybersecurity;Proudly+From+Morocco+%F0%9F%87%B2%F0%9F%87%A6" alt="Typing SVG" />
-  </a>
-</h2>
+I'm a master's student in **Computer Engineering and Embedded Systems** at FSA Agadir, Morocco 🇲🇦
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=evl44&label=Profile+Views&base=0&color=b40e9e&style=flat" alt="Profile Views" />
-  
-  <h2 align="center" style="border-bottom: none; margin-top: 20px;">Computer & Embedded Systems Engineer</h2>
+I like working on software that has to fit the hardware it runs on. Lately, I’ve been exploring a question on the Raspberry Pi — how much of a live camera feed can a model process in real time?
 
-  <p align="center" style="max-width: 650px; margin: 0 auto; line-height: 1.5; font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 0.95rem; color: #8b949e;">
-      Master's student in Computer Engineering & Embedded Systems at FSA Agadir 🇲🇦. I love bridging the gap between hardware and software, whether I'm building smart embedded tools, exploring machine learning, or developing full-stack web platforms like Watchzone. Always passionate about technology, cybersecurity, and entrepreneurship.
-  </p>
-</div>
+## Selected work
+
+**Raspberry Pi · Computer vision**  
+I explored how sampling one frame in three changes the workload for a model running on the Pi. The interesting part was figuring out when the camera delivers frames faster than the model can process them.
+
+**Watchzone · Full-stack web development**  
+I built Watchzone as a full-stack web platform, working on both the interface people use and the server-side logic behind it.
+
+**Data lakehouse · Big data**  
+For a university lab, I worked with a Docker Compose setup that pairs MinIO for object storage with Apache Spark for data processing.
+
+## Tools I use
+
+| Area | Technologies |
+| :--- | :--- |
+| Embedded systems | `C` `C++` `Arduino` `Raspberry Pi` `Linux` |
+| Machine learning & data | `Python` `scikit-learn` `MATLAB` `Spark` |
+| Web interfaces | `JavaScript` `React` `Next.js` `Tailwind CSS` |
+| Backend & databases | `Node.js` `Express` `Laravel` `MySQL` `MongoDB` |
+| Development | `Git` `Docker` `Postman` `Figma` |
 
 ---
 
-<h3 align="center">🔗 Connect with Me</h3>
-<p align="center">
-  <a href="https://abdelouahed.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/abdelouahed-id-boubrik" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/evl_44" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://instagram.com/abdoidboubrik" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:abdelouahedidboubrik@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<h3 align="center">🧠 Languages & Tools</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,python,java,js,php,html,css,sass,bootstrap,tailwind,react,nextjs,nodejs,express,laravel,mysql,mongodb,matlab,linux,git,figma,ps,postman,sklearn&perline=13" />
-</p>
- 
----
-<h3 align="center">📊 My GitHub Journey</h3>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=evl44&theme=dracula&hide_border=true" alt="GitHub Streak" height="110"/>
-  <img src="https://awesome-github-stats.azurewebsites.net/user-stats/evl44?cardType=level&theme=dracula&preferLogin=false&hide_border=true" alt="GitHub Stats" height="110"/>
-
-</p>
+Working on embedded vision or building a connected device? [I'd love to hear about it.](mailto:abdelouahedidboubrik@gmail.com)
